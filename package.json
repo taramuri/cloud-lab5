@@ -1,0 +1,15 @@
+  {
+      "name": "lab5-docker-app",
+      "version": "1.0.0",
+      "description": "LR5",
+      "main": "server.js",
+      "scripts": {
+        "start": "node server.js"
+      },
+      "keywords": ["docker", "express", "web-server"],
+      "author": "Tetiana Holub",
+      "license": "MIT",
+      "dependencies": {
+        "express": "^4.18.2"
+      }
+    }
